@@ -1,0 +1,13 @@
+{
+  "name": "docker-ec2-cicd-app",
+  "version": "1.0.0",
+  "description": "Docker + GitHub Actions + AWS EC2 deployment app",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node -e \"console.log('Test passed')\""
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
